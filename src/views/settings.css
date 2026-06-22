@@ -1,0 +1,274 @@
+.settings-admin-root { -fx-background-color: #020617; }
+.settings-member-root { -fx-background-color: #f8fafc; }
+
+.settings-scroll {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-border-width: 0;
+}
+.settings-scroll .viewport { -fx-background-color: transparent; }
+
+.settings-scroll .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 8;
+}
+.settings-scroll .scroll-bar:vertical .thumb {
+    -fx-background-color: #1e293b;
+    -fx-background-radius: 10;
+}
+
+.house-info-card, .profile-section-container, .guide-card, .danger-card {
+    -fx-padding: 35;
+    -fx-background-radius: 35;
+    -fx-border-width: 0;
+}
+
+.settings-admin-root .house-info-card,
+.settings-admin-root .profile-section-container,
+.settings-admin-root .guide-card {
+    -fx-background-color: #0a1329;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 30, 0, 0, 15);
+}
+
+.settings-member-root .house-info-card,
+.settings-member-root .profile-section-container,
+.settings-member-root .guide-card {
+    -fx-background-color: white;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 20, 0, 0, 5);
+}
+
+.settings-admin-root .danger-card {
+    -fx-background-color: linear-gradient(to bottom right, #1a0505, #0a1329);
+    -fx-effect: dropshadow(gaussian, rgba(239, 68, 68, 0.15), 30, 0, 0, 0);
+}
+
+.settings-section-title {
+    -fx-text-fill: #a5d8ff !important;
+    -fx-font-size: 24px;
+    -fx-font-weight: 900;
+    -fx-effect: dropshadow(gaussian, rgba(165, 216, 255, 0.4), 10, 0, 0, 0);
+}
+
+.settings-admin-root Label { -fx-text-fill: #94a3b8 !important; -fx-font-weight: 900; -fx-font-size: 11px; }
+.settings-member-root Label { -fx-text-fill: #64748b !important; -fx-font-weight: 900; }
+
+.display-fullname-big {
+    -fx-font-size: 32px;
+    -fx-font-weight: 900;
+    -fx-text-fill: white !important;
+}
+
+.settings-field, .settings-caption-area {
+    -fx-background-radius: 15;
+    -fx-padding: 12;
+    -fx-border-width: 0;
+    -fx-font-weight: bold;
+}
+
+.settings-admin-root .settings-field,
+.settings-admin-root .settings-caption-area {
+    -fx-background-color: #050a18 !important;
+    -fx-control-inner-background: #050a18 !important;
+    -fx-text-fill: white !important;
+    -fx-prompt-text-fill: #334155;
+}
+
+.settings-member-root .settings-field,
+.settings-member-root .settings-caption-area {
+    -fx-background-color: #f1f5f9 !important;
+    -fx-control-inner-background: #f1f5f9 !important;
+    -fx-text-fill: #1e293b !important;
+}
+
+.settings-field:focused {
+    -fx-border-color: #3b82f6;
+    -fx-border-width: 1;
+    -fx-border-radius: 15;
+}
+
+.btn-save-profile {
+    -fx-background-color: linear-gradient(to bottom right, #3b82f6, #60a5fa);
+    -fx-text-fill: white !important;
+    -fx-font-weight: 900;
+    -fx-background-radius: 15;
+    -fx-padding: 15 30;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(59, 130, 246, 0.4), 15, 0, 0, 5);
+}
+.btn-save-profile:hover {
+    -fx-background-color: linear-gradient(to bottom right, #60a5fa, #a5d8ff);
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.btn-delete-account {
+    -fx-background-color: linear-gradient(to bottom right, #991b1b, #7f1d1d);
+    -fx-text-fill: white !important;
+    -fx-font-weight: 900;
+    -fx-background-radius: 15;
+    -fx-padding: 12;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(239, 68, 68, 0.3), 15, 0, 0, 0);
+}
+.btn-delete-account:hover {
+    -fx-background-color: #dc2626;
+    -fx-effect: dropshadow(gaussian, rgba(239, 68, 68, 0.5), 20, 0, 0, 0);
+}
+
+.btn-change-avatar {
+    -fx-background-color: #3b82f6;
+    -fx-text-fill: white;
+    -fx-background-radius: 50;
+    -fx-min-width: 40;
+    -fx-min-height: 40;
+    -fx-border-width: 0 !important;
+    -fx-font-size: 16px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 10, 0, 0, 5);
+}
+
+.settings-section-title {
+    -fx-text-fill: #a5d8ff !important;
+    -fx-font-size: 22px;
+    -fx-font-weight: 900;
+    -fx-effect: dropshadow(gaussian, rgba(165, 216, 255, 0.5), 10, 0, 0, 0);
+    -fx-padding: 0 0 10 0;
+}
+
+.settings-section-title-red {
+    -fx-text-fill: #ff8787 !important;
+    -fx-font-size: 22px;
+    -fx-font-weight: 900;
+    -fx-effect: dropshadow(gaussian, rgba(255, 135, 135, 0.5), 10, 0, 0, 0);
+}
+
+.modal-card-confirm-red {
+    -fx-background-color: linear-gradient(to bottom right, #1a0505, #0a1329);
+    -fx-background-radius: 40;
+    -fx-padding: 30;
+    -fx-border-color: #7f1d1d;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.8), 50, 0, 0, 20);
+}
+
+.modal-text-white {
+    -fx-text-fill: white !important;
+    -fx-font-weight: bold;
+    -fx-text-alignment: CENTER;
+}
+
+.btn-modal-cancel-simple {
+    -fx-background-color: #1e293b;
+    -fx-text-fill: #94a3b8 !important;
+    -fx-font-weight: 900;
+    -fx-background-radius: 12;
+    -fx-padding: 10 20;
+    -fx-cursor: hand;
+    -fx-border-width: 0;
+}
+.btn-modal-cancel-simple:hover {
+    -fx-background-color: #334155;
+    -fx-text-fill: white !important;
+}
+
+.combo-box {
+    -fx-background-color: #050a18 !important;
+    -fx-background-radius: 15;
+    -fx-padding: 5;
+    -fx-border-color: #1e3a8a;
+    -fx-border-width: 1;
+}
+.combo-box .label { -fx-text-fill: white !important; -fx-font-weight: 900; }
+.combo-box .context-menu {
+    -fx-background-color: #0f172a;
+    -fx-border-color: #3b82f6;
+    -fx-background-radius: 10;
+}
+.combo-box .list-cell { -fx-text-fill: white; -fx-background-color: transparent; }
+.combo-box .list-cell:hover { -fx-background-color: #2563eb; }
+
+.modal-card-custom {
+    -fx-background-color: #0a1329;
+    -fx-background-radius: 40;
+    -fx-padding: 40;
+    -fx-spacing: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.8), 50, 0, 0, 20);
+    -fx-border-color: rgba(165, 216, 255, 0.1);
+    -fx-border-width: 1;
+}
+
+.modal-card-custom Label {
+    -fx-text-fill: #cbd5e1 !important;
+    -fx-font-size: 15px;
+    -fx-text-alignment: CENTER;
+    -fx-font-weight: bold;
+}
+
+.display-role-tag {
+    -fx-background-color: #1e3a8a;
+    -fx-text-fill: white !important;
+    -fx-font-size: 10px;
+    -fx-font-weight: 900;
+    -fx-padding: 5 15;
+    -fx-background-radius: 20;
+}
+
+.profile-section-container {
+    -fx-alignment: CENTER;
+}
+.avatar-highlight-col {
+    -fx-alignment: CENTER;
+}
+.form-edit-col {
+    -fx-alignment: CENTER;
+}
+
+.combo-box {
+    -fx-background-color: #050a18 !important;
+    -fx-background-radius: 15;
+    -fx-padding: 5;
+    -fx-border-width: 0 !important;
+    -fx-border-color: transparent !important;
+}
+
+.combo-box .list-cell {
+    -fx-background-color: transparent !important;
+    -fx-text-fill: white !important;
+    -fx-font-weight: 900;
+}
+
+.combo-box .context-menu,
+.combo-box .list-view {
+    -fx-background-color: #0f172a !important;
+    -fx-background-radius: 12;
+    -fx-border-width: 0 !important;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.8), 20, 0, 0, 10);
+}
+
+.combo-box .list-view .viewport {
+    -fx-background-color: transparent !important;
+}
+
+.modal-card-custom,
+.modal-card-confirm-red {
+    -fx-border-width: 0 !important;
+    -fx-border-color: transparent !important;
+    -fx-background-insets: 0 !important;
+}
+
+.settings-field, .settings-caption-area {
+    -fx-border-width: 0 !important;
+    -fx-border-color: transparent !important;
+}
+
+.settings-admin-root .settings-field:focused,
+.settings-admin-root .settings-caption-area:focused {
+    -fx-background-color: #050a18 !important;
+    -fx-border-width: 0 !important;
+    -fx-effect: dropshadow(gaussian, rgba(59, 130, 246, 0.3), 10, 0, 0, 0);
+}
+
+.settings-scroll, .settings-scroll .viewport {
+    -fx-background-color: transparent !important;
+    -fx-border-width: 0 !important;
+}
